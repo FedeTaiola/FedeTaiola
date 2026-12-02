@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220" width="1000" height="220" role="img" aria-label="Federico Taiola">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f0c29"/>
+      <stop offset="0.55" stop-color="#302b63"/>
+      <stop offset="1" stop-color="#24243e"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F75C7E"/>
+      <stop offset="1" stop-color="#7C5CFF"/>
+    </linearGradient>
+    <style>
+      .name { font: 700 54px 'Segoe UI', Arial, sans-serif; fill: #ffffff; }
+      .sub  { font: 400 20px 'Segoe UI', Arial, sans-serif; fill: #c9c6ee; letter-spacing: 3px; }
+      .dot  { animation: pulse 3s ease-in-out infinite; transform-origin: center; }
+      .dot2 { animation: pulse 3s ease-in-out infinite 1.5s; transform-origin: center; }
+      @keyframes pulse { 0%,100% { opacity: .15 } 50% { opacity: .55 } }
+    </style>
+  </defs>
+  <rect width="1000" height="220" rx="18" fill="url(#bg)"/>
+  <circle class="dot"  cx="880" cy="60"  r="70" fill="#F75C7E"/>
+  <circle class="dot2" cx="940" cy="170" r="50" fill="#7C5CFF"/>
+  <text class="name" x="60" y="105">Federico Taiola</text>
+  <rect x="62" y="124" width="120" height="5" rx="2.5" fill="url(#accent)"/>
+  <text class="sub" x="62" y="164">AI BUILDER · COMPUTER VISION · IOT · FULL STACK</text>
+</svg>

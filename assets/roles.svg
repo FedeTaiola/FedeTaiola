@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 44" width="520" height="44" role="img" aria-label="Computer Science Student, AI Builder, Computer Vision Developer, IoT Engineer">
+  <defs>
+    <style>
+      text { font: 600 18px 'Segoe UI', Arial, sans-serif; fill: #ffffff; text-anchor: middle; opacity: 0; }
+      .a { animation: show 12s infinite 0s; }
+      .b { animation: show 12s infinite 3s; }
+      .c { animation: show 12s infinite 6s; }
+      .d { animation: show 12s infinite 9s; }
+      @keyframes show { 0% {opacity:0} 4% {opacity:1} 22% {opacity:1} 26% {opacity:0} 100% {opacity:0} }
+    </style>
+  </defs>
+  <rect width="520" height="44" rx="22" fill="#302b63"/>
+  <text class="a" x="260" y="28">Computer Science Student @ UniBS</text>
+  <text class="b" x="260" y="28">AI Builder</text>
+  <text class="c" x="260" y="28">Computer Vision Developer</text>
+  <text class="d" x="260" y="28">IoT &amp; Full-Stack Engineer</text>
+</svg>
