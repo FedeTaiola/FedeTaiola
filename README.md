@@ -69,6 +69,20 @@ Real-time playing-card detection with YOLOv11. University project @ UniBS.<br/><
 </tr>
 </table>
 
+### 🪟 Windows utilities
+
+<table>
+<tr>
+<td valign="top">
+
+**[👆 Swipe Esplora File](https://github.com/FedeTaiola/swipe-esplora-file)**<br/>
+The browser's two-finger "swipe to go back", in Windows File Explorer. A single tiny exe, no dependencies. [Download](https://github.com/FedeTaiola/swipe-esplora-file/releases/latest)<br/><br/>
+<img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white"> <img src="https://img.shields.io/badge/Windows-0078D4?style=flat-square"> <img src="https://img.shields.io/badge/Win32%20%2F%20HID-302b63?style=flat-square">
+
+</td>
+</tr>
+</table>
+
 ### 🧠 AI Systems &amp; Tools
 
 <table>
